@@ -6,7 +6,7 @@ const PWS_FORM_SLUG = 'trad-white';
 
 // RSVPs close automatically at this time (Lagos time, Africa/Lagos). After it the form
 // is only hidden, not removed: move the date later to reopen it. null = no deadline (open).
-const PWS_FORM_CLOSES_AT = null;
+const PWS_FORM_CLOSES_AT = '2026-12-02 21:00';
 define('PWS_FORM_CLOSED', PWS_FORM_CLOSES_AT !== null && new DateTimeImmutable('now', new DateTimeZone('Africa/Lagos'))
     >= new DateTimeImmutable(PWS_FORM_CLOSES_AT, new DateTimeZone('Africa/Lagos')));
 
